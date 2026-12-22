@@ -1,4 +1,3 @@
-
 <div align=center> 
   <a href="https://github.com/CoolHo1129">
     <img src="https://capsule-render.vercel.app/api?text=CoolHo's%20Github&type=waving&color=7ebad6&fontColor=ffffff&fontAlignY=35&animation=fadeIn&height=150&section=header" alt="CoolHo's Github Header">
@@ -22,11 +21,7 @@ Member of the <strong>UNIST Vision and Learning Lab (UVLL)</strong>, advised by 
 </p>
 
 <p>
-My research interests lie in <strong>Computer Vision</strong>, <strong>3D Vision</strong>, <strong>Vision-Language Models</strong>, and <strong>Deep Learning</strong>.
-</p>
-
-<p>
-I am interested in advancing visual understanding and 3D reconstruction through deep learning.
+I work on fast methods that reconstruct animatable 3D hands and humans from as little as a single image.
 </p>
 
 <p>
@@ -41,10 +36,32 @@ I am interested in advancing visual understanding and 3D reconstruction through 
 
 <div align=center>
 
+<h1>📄 Featured Publication</h1>
+
+<p>
+<strong>InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image</strong>
+</p>
+
+<p>
+<strong>Chanho Kim</strong>, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On, Seungryul Baek
+<br>
+<strong>NeurIPS 2026</strong>
+</p>
+
+📄 <a href="https://arxiv.org/abs/2611.08330"><strong>Paper</strong></a> •
+🌐 <a href="https://coolho1129.github.io/InstantHand-page/"><strong>Project</strong></a> •
+💻 <a href="https://github.com/coolho1129/InstantHand"><strong>Code</strong></a>
+
+</div>
+
+<br><br>
+
+<div align=center>
+
 <h1>📬 Contact</h1>
 
 📧 <a href="mailto:coolho1129@unist.ac.kr"><strong>Email</strong></a> •
-🔗 <a href="https://www.linkedin.com/in/chanho-kim-891a542a2"><strong>LinkedIn</strong></a> •
+🔗 <a href="https://www.linkedin.com/in/coolho1129"><strong>LinkedIn</strong></a> •
 📚 <a href="https://scholar.google.com/citations?user=SW-_ah8AAAAJ&hl=ko"><strong>Scholar</strong></a>
 
 </div>
@@ -55,10 +72,12 @@ I am interested in advancing visual understanding and 3D reconstruction through 
 
 <h1>🔬 Research Interests</h1>
 
-<b>Computer Vision</b><br>
-<b>3D Vision & Reconstruction</b><br>
+<b>3D Human &amp; Hand Reconstruction</b><br>
+<b>3D Gaussian Splatting &amp; Animatable Avatars</b><br>
+<b>3D Pose &amp; Mesh Estimation</b><br>
 <b>Vision-Language Models</b><br>
-<b>Multimodal AI</b>
+<b>Vision-Language-Action Models</b><br>
+<b>Dexterous Robotic Manipulation</b>
 
 </div>
 
@@ -66,7 +85,7 @@ I am interested in advancing visual understanding and 3D reconstruction through 
 
 <div align=center>
 
-<h1>🛠️ Tech Stack</h1>
+<h1>🛠 Tech Stack</h1>
 
 <h3>🤖 Artificial Intelligence</h3>
 
@@ -112,42 +131,3 @@ I am interested in advancing visual understanding and 3D reconstruction through 
 </a>
 
 </div>
-
-
-
-
-
-
-
-
-<!--github--!>
-
- <!-- Anurag's GitHub Stats Card 
-  <a href="https://github.com/CoolHo1129">
-    <img src="https://github-readme-stats.vercel.app/api?username=CoolHo1129&show_icons=true&rank_icon=github" alt="Anurag's GitHub Stats">
-  </a>
-  -->
-<!-- 
- 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=CoolHo1129&show_icons=true&rank_icon=github)
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=coolho123)](https://solved.ac/coolho123/)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=coolho1129&&layout=compact&hide=jupyter%20notebook)   
-
-ㅣ
-# 📫 How to reach me: ...
-
-
-<!--
-**CoolHo1129/CoolHo1129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-
-- 👯 I’m looking to collaborate on ...
-
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
