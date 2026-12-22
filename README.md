@@ -36,28 +36,6 @@ I work on fast methods that reconstruct animatable 3D hands and humans from as l
 
 <div align=center>
 
-<h1>📄 Featured Publication</h1>
-
-<p>
-<strong>InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image</strong>
-</p>
-
-<p>
-<strong>Chanho Kim</strong>, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On, Seungryul Baek
-<br>
-<strong>NeurIPS 2026</strong>
-</p>
-
-📄 <a href="https://arxiv.org/abs/2611.08330"><strong>Paper</strong></a> •
-🌐 <a href="https://coolho1129.github.io/InstantHand-page/"><strong>Project</strong></a> •
-💻 <a href="https://github.com/coolho1129/InstantHand"><strong>Code</strong></a>
-
-</div>
-
-<br><br>
-
-<div align=center>
-
 <h1>📬 Contact</h1>
 
 📧 <a href="mailto:coolho1129@unist.ac.kr"><strong>Email</strong></a> •
